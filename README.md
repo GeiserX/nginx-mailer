@@ -49,7 +49,7 @@ The site is served on port 80, with `/api/contact` and `/health` behind nginx. C
 
 If you are choosing where to serve your site and its contact form, these pair well with nginx-mailer:
 
-- **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — a Linux VPS to serve your site and its contact form; **up to 20% off** your first 12+ month plan (code `ZETQINFOOMAB`).
+- **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — a Linux VPS to serve your site and its contact form; **up to 20% off** your first 12+ month plan (new customers, code `ZETQINFOOMAB`).
 - **[Railway](https://railway.com?referralCode=QfZlHJ)** — run the image with no server to look after (outbound SMTP on Railway needs the Pro plan); **$20 credit** when you upgrade to a paid plan.
 - **[CashPilot](https://github.com/GeiserX/CashPilot)** — another project by the same author: a self-hosted dashboard that puts idle homelab hardware to work.
 - More tools and discounts across GeiserX projects: **[geiserx.github.io/referrals](https://geiserx.github.io/referrals/)**.
