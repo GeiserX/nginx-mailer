@@ -50,7 +50,7 @@ The site is served on port 80, with `/api/contact` and `/health` behind nginx. C
 **Disclosure.** The links in the list below are affiliate links: if you sign up through them, the maintainer earns a commission at no extra cost to you.
 
 - [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB): 20% off your first plan with code `ZETQINFOOMAB`, for a VPS to serve your site and its contact form.
-- [Railway](https://railway.com?referralCode=QfZlHJ): $20 of starter credit when you move to a paid plan, to run the image with no server to look after.
+- [Railway](https://railway.com?referralCode=QfZlHJ): $20 of starter credit when you move to a paid plan, to run the image with no server to look after. Railway allows outbound SMTP only on the Pro plan and above, so the contact form needs that plan.
 
 See every offer and more ways to support GeiserX at [geiserx.github.io/referrals](https://geiserx.github.io/referrals/).
 
